@@ -316,3 +316,9 @@ a {
     align-items: flex-start;
   }
 }
+.hero {
+  background-image: url("../img/1 (1).jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
