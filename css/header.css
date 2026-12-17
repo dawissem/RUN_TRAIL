@@ -1,0 +1,81 @@
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.navbar {
+  padding: 24px 0;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-brand {
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 31px;
+  font-weight: 900;
+  letter-spacing: -1px;
+  line-height: 0.8;
+}
+
+.navbar-brand span {
+  color: #ff5a1f;
+}
+
+.navbar-brand small {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 8px;
+  letter-spacing: 2.2px;
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #ff5a1f;
+}
+
+.nav-links .nav-cta {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 12px 17px;
+}
+
+.nav-links .nav-cta:hover {
+  background: #ff5a1f;
+  border-color: #ff5a1f;
+  color: #fff;
+}
+
+@media (max-width: 991px) {
+  .navbar .container {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
