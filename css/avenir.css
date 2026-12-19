@@ -1,0 +1,123 @@
+/**
+* TODO : améliorer le style des cards selon le style dans figma 
+*/
+
+
+.avenir-hero{
+    margin : 10px;  
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+    gap :  15px;
+    margin-bottom: 20px;
+}
+span{
+    color: #ff5a1f;
+}
+.avenir-hero h1{
+    color: black;
+    font-size:70px;
+    font-weight: bolder;
+
+}
+.avenir-hero a{
+    text-decoration: none;
+}
+.avenir-hero button{
+    background-color: #ff5a1f;
+    padding: 10px;
+    margin-right: 10px;
+
+
+}
+.avenir-hero > div{
+    width: 500px;
+}
+.avenir-hero button a{
+    color: white;
+}
+.avenir-hero a{
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.highlights {
+    position: relative;
+    width: 400px;
+    height: 400px;
+}
+
+
+.highlights img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    position: absolute;
+    display:inline-block;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    padding: 15px;
+    box-sizing: border-box;
+
+    background-color: #ff5a1f;
+    color: white;
+}
+.search-events{
+    margin : 10px;  
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+    gap :  15px;
+    margin-bottom: 20px;
+}
+.search-events h1{
+    color: black;
+    font-size:50px;
+    font-weight: bolder;
+}
+.filter{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+.filter button{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: none;
+    padding: 20px;
+    background-color: white;
+
+}
+.filter button:hover{
+    background-color: black;
+    color: white;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr) ;
+    gap : 20px
+}
+aside{
+    display: flex;
+    background-color: #ff5a1f;
+    color: white;
+    justify-content: space-between;
+    padding: 30px;
+}
+aside button{
+    display: inline-block;
+    width: fit-content;
+    height: fit-content;
+     padding: 15px 25px;
+    color:white;
+    background-color: black;
+    border: none;
+
+}
