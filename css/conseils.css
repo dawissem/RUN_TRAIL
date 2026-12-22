@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap");
+
+/* Tout est limité à .page-conseils pour ne pas toucher au header/footer */
+.page-conseils {
+  --orange: #ff5a1f;
+  --noir: #171615;
+  --beige: #e9e6e0;
+  --clair: #f4f3ef;
+  --pad: clamp(20px, 6vw, 90px);
+  font-family: "Barlow", Arial, sans-serif;
+  color: var(--noir);
+  background: var(--clair);
+}
+.page-conseils h1,
+.page-conseils h2,
+.page-conseils h3 {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-weight: 700;
+  line-height: 1;
+  margin: 0 0 14px;
+}
+.page-conseils p { margin: 0 0 20px; line-height: 1.5; }
+.page-conseils img { display: block; width: 100%; object-fit: cover; }
+
+.page-conseils .label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--orange);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.page-conseils a:focus-visible { outline: 3px solid #1565c0; outline-offset: 3px; }
+
+.page-conseils .btn-dark-run {
+  display: inline-block;
+  padding: 12px 20px;
+  background: var(--noir);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.page-conseils .btn-dark-run:hover { background: #333; }
+.page-conseils .link-run {
+  color: var(--noir);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.page-conseils .link-run:hover { text-decoration: underline; }
+
+/* Hero */
+.page-conseils .contact-hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 60px);
+  padding: 48px var(--pad);
+  background: var(--orange);
+}
+.page-conseils .highlights { position: relative; }
+.page-conseils .highlights img { aspect-ratio: 3 / 2; }
+.page-conseils .caption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 12px 18px;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.8rem;
+}
+.page-conseils .caption p { margin: 0; font-size: 0.7rem; }
+.page-conseils .hero-text .label { color: var(--noir); }
+.page-conseils h1 { font-size: clamp(3rem, 6.5vw, 6rem); }
+.page-conseils .hero-text p { max-width: 48ch; }
+.page-conseils .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+
+/* Conseil du moment */
+.page-conseils .motivation {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 60px);
+  padding: 48px var(--pad);
+  background: var(--beige);
+}
+.page-conseils .motivation img { aspect-ratio: 2 / 1; }
+.page-conseils .motivation h2 { font-size: clamp(2rem, 3.8vw, 3.4rem); }
+.page-conseils .motivation p { max-width: 55ch; }
+
+/* Parcours */
+.page-conseils .conseils { padding: 56px var(--pad); }
+.page-conseils .conseils-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+.page-conseils .conseils-head h2 { margin: 0; font-size: clamp(2.2rem, 4vw, 3.5rem); }
+
+.page-conseils .timeline { position: relative; list-style: none; margin: 0; padding: 0; }
+.page-conseils .timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--orange);
+}
+.page-conseils .timeline li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr);
+  grid-template-areas: "card number step";
+  align-items: center;
+  column-gap: clamp(16px, 4vw, 56px);
+  margin-bottom: 28px;
+}
+.page-conseils .timeline li:last-child { margin-bottom: 0; }
+.page-conseils .timeline li.reverse { grid-template-areas: "step number card"; }
+
+.page-conseils .number {
+  grid-area: number;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.page-conseils .step { grid-area: step; }
+.page-conseils .reverse .step { text-align: right; }
+.page-conseils .step h3 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); }
+.page-conseils .step p { margin: 0; font-size: 0.9rem; color: #66625d; }
+
+.page-conseils .card-run {
+  grid-area: card;
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  background: #fff;
+}
+.page-conseils .card-run img { height: 100%; min-height: 180px; }
+.page-conseils .card-run > div { padding: 18px 20px; }
+.page-conseils .card-run h3 { font-size: 1.5rem; }
+.page-conseils .card-run p { font-size: 0.85rem; color: #66625d; margin-bottom: 12px; }
+
