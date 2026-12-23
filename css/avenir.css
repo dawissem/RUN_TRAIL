@@ -2,148 +2,147 @@
 * TODO : améliorer le style des cards selon le style dans figma 
 */
 
-
-.avenir-hero{
-    margin : 10px;  
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    padding: 20px;
-    gap :  15px;
-    margin-bottom: 20px;
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap");
+.avenir-hero {
+  margin: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 20px;
+  gap: 15px;
+  margin-bottom: 20px;
 }
-span{
-    color: #ff5a1f;
+span {
+  color: #ff5a1f;
 }
-.avenir-hero h1{
-    color: black;
-    font-size:70px;
-    font-weight: bolder;
-
+.avenir-hero h1 {
+  color: black;
+  font-size: 70px;
+  font-weight: bolder;
 }
-.avenir-hero a{
-    text-decoration: none;
+.avenir-hero a {
+  text-decoration: none;
 }
-.avenir-hero button{
-    background-color: #ff5a1f;
-    padding: 10px;
-    margin-right: 10px;
-
-
+.avenir-hero button {
+  background-color: #ff5a1f;
+  padding: 10px;
+  margin-right: 10px;
 }
-.avenir-hero > div{
-    width: 500px;
+.avenir-hero > div {
+  width: 500px;
 }
-.avenir-hero button a{
-    color: white;
+.avenir-hero button a {
+  color: white;
 }
-.avenir-hero a{
-    color: black;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+.avenir-hero a {
+  color: black;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
 .highlights {
-    position: relative;
-    width: 400px;
-    height: 400px;
+  position: relative;
+  width: 400px;
+  height: 400px;
 }
 
-
 .highlights img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .caption {
-    position: absolute;
-    display:inline-block;
-    bottom: 0;
-    left: 0;
-    z-index: 2;
-    padding: 15px;
-    box-sizing: border-box;
+  position: absolute;
+  display: inline-block;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  padding: 15px;
+  box-sizing: border-box;
 
-    background-color: #ff5a1f;
-    color: white;
+  background-color: #ff5a1f;
+  color: white;
 }
-.search-events{
-    margin : 10px;  
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    padding: 20px;
-    gap :  15px;
-    margin-bottom: 20px;
+.search-events {
+  margin: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 20px;
+  gap: 15px;
+  margin-bottom: 20px;
 }
-.search-events h1{
-    color: black;
-    font-size:50px;
-    font-weight: bolder;
+.search-events h1 {
+  color: black;
+  font-size: 50px;
+  font-weight: bolder;
 }
-.filter{
-    list-style: none;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    gap: 10px;
+.filter {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
 }
-.filter button{
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    border: none;
-    padding: 20px;
-    background-color: white;
-
+.filter button {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  border: none;
+  padding: 20px;
+  background-color: white;
 }
-.filter button:hover{
-    background-color: black;
-    color: white;
+.filter button:hover {
+  background-color: black;
+  color: white;
 }
 .cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-    gap: 26px;
-    padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 26px;
+  padding: 24px;
 }
 
 .card {
-    display: flex;
-    flex-direction: column;
-    background-color: white;
-    border: 1px solid #ddd;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: box-shadow 0.25s, transform 0.25s;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s;
 }
 
 .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(33, 37, 41, 0.15);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(33, 37, 41, 0.15);
 }
 
 /* zone image */
 .card > div {
-    position: relative;
-    aspect-ratio: 3 / 2;
+  position: relative;
+  aspect-ratio: 3 / 2;
 }
 
 .card > div img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .card strong {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    z-index: 2;
-    padding: 8px 18px;
-    border-radius: 50px;
-    background-color: #ff5a1f;
-    color: white;
-    font-size: 0.9rem;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background-color: #ff5a1f;
+  color: white;
+  font-size: 0.9rem;
 }
 
 /* contenu */
@@ -151,72 +150,70 @@ span{
 .card > h2,
 .card > p,
 .card > .btn {
-    margin: 0 18px;
+  margin: 0 18px;
 }
 
 .card > span {
-    margin-top: 16px;
-    color: #c2410c;
-    font-weight: 600;
+  margin-top: 16px;
+  color: #c2410c;
+  font-weight: 600;
 }
 
 .card > h2 {
-    margin-top: 4px;
-    margin-bottom: 10px;
-    font-size: 1.6rem;
-    line-height: 1.2;
-    color: #212529;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: #212529;
 }
 
 .card > p {
-    color: #495057;
+  color: #495057;
 }
 
 /* pousse la distance et le bouton en bas */
 .card > .distance {
-    margin-top: auto;
-    padding-top: 14px;
-    padding-bottom: 14px;
-    border-top: 1px solid #eee;
-    font-weight: 700;
-    color: #212529;
+  margin-top: auto;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  border-top: 1px solid #eee;
+  font-weight: 700;
+  color: #212529;
 }
 
 .card > p:not(.distance) {
-    margin-bottom: 16px;
+  margin-bottom: 16px;
 }
 
 .card > .btn {
-    margin-bottom: 18px;
-    padding: 12px;
-    border: 2px solid #ff5a1f;
-    border-radius: 8px;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    color: #c2410c;
+  margin-bottom: 18px;
+  padding: 12px;
+  border: 2px solid #ff5a1f;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  color: #c2410c;
 }
 
-.card > .btn:hover{
-    background-color: #ff5a1f;
-    color: white;
+.card > .btn:hover {
+  background-color: #ff5a1f;
+  color: white;
 }
 
-
-aside{
-    display: flex;
-    background-color: #ff5a1f;
-    color: white;
-    justify-content: space-between;
-    padding: 30px;
+aside {
+  display: flex;
+  background-color: #ff5a1f;
+  color: white;
+  justify-content: space-between;
+  padding: 30px;
 }
-aside button{
-    display: inline-block;
-    width: fit-content;
-    height: fit-content;
-     padding: 15px 25px;
-    color:white;
-    background-color: black;
-    border: none;
-
+aside button {
+  display: inline-block;
+  width: fit-content;
+  height: fit-content;
+  padding: 15px 25px;
+  color: white;
+  background-color: black;
+  border: none;
 }
