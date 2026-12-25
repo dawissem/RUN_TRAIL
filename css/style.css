@@ -27,10 +27,11 @@ a {
 
 /* HEADER */
 .site-header {
-  position: absolute;
-  z-index: 5;
+  position: absolute; /*El header yet7at فوق el page, w ma ya5ouch blassa fi ترتيب el elements normal. */
+  z-index: 5; /*   Y7added chkoun yodhher fou9 chkoun.
+                  El header houni yodhher fou9 les éléments elli 3andhom z-index a9al men 5. */
   width: 100%;
-  top: 0;
+  top: 0; /*   Yelssa9 el header mel fou9 (distance 0). */
   left: 0;
 }
 
@@ -43,16 +44,21 @@ a {
   font-family: "Barlow Condensed", sans-serif;
   font-size: 31px;
   font-weight: 900;
-  letter-spacing: -1px;
-  line-height: 0.8;
+  letter-spacing: -1px; /*   Tna9es el espace bin les lettres b 1 pixel.
+   Ya3ni les lettres ywalliw a9reb l ba3dhhom.*/
+  line-height: 0.8; /*   T7added el hauteur bin les lignes mta3 el texte.
+   0.8 ya3ni hauteur el ligne = 0.8 × font-size.
+   El lignes ywaliw 9rab l ba3dhhom barcha.*/
 }
 
 .navbar-brand span {
-  color: var(--orange);
+  color: var(
+    --orange
+  ); /* color: var(--orange);  تبدّل لون النص باللون المخزّن في variable اسمها --orange. */
 }
 
 .navbar-brand small {
-  display: block;
+  display: block; /* display: block; يخلي العنصر ياخو سطر وحدو ويشدّ العرض المتاح من الـ parent. */
   font-family: "DM Sans", sans-serif;
   font-size: 8px;
   letter-spacing: 2.2px;
@@ -70,7 +76,7 @@ a {
   color: #fff;
   font-size: 12px;
   font-weight: 700;
-  transition: color 0.2s ease;
+  transition: color 0.2s ease; /* transition: color 0.2s ease; تخلي تبديل لون العنصر يصير تدريجياً في 0.2 ثانية وبطريقة سلسة. */
 }
 
 .nav-links a:hover {
@@ -94,8 +100,10 @@ a {
 /* HERO */
 .hero {
   min-height: 750px;
-  position: relative;
-  display: flex;
+  position: relative; /* position: relative; تخلي العنصر يبقى في بلاصتو العادية وتنجم تحرّكو باستعمال top, right, bottom, left. */
+  display: flex; /* display: flex; تخلي les éléments اللي داخل div يجيوا بجنب بعضهم موش تحت بعضهم.
+   Exemple: Logo | Accueil | Contact
+*/
   align-items: center;
   background:
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.65)),
@@ -110,7 +118,7 @@ a {
 
 .hero-content {
   position: relative;
-  z-index: 1;
+  z-index: 1; /* z-index: 1; يخلي العنصر يظهر فوق عنصر آخر كان الزوز متداخلين، حسب قيمة z-index متاعهم. */
   color: #fff;
   padding-top: 100px;
 }
@@ -186,7 +194,7 @@ a {
 }
 
 .hero-note span {
-  display: inline-block;
+  display: inline-block; /* display: inline-block; يخلي العنصر يجي بجنب العناصر الأخرى، وفي نفس الوقت تنجم تتحكم في width و height متاعو. */
   width: 7px;
   height: 7px;
   border-radius: 50%;
@@ -277,7 +285,9 @@ a {
 @media (max-width: 991px) {
   .navbar {
     padding: 20px 0;
-  }
+  }/* @media (max-width: 991px) يعني كي تصغّر الشاشة وتولي 991px ولا أقل، يتبدّل التصميم باش يتناسب مع téléphone ولا tablette. */
+
+/* padding: 20px 0; يعني نزيدو espace 20px من الفوق والتحت للـ navbar. */
 
   .nav-links {
     gap: 15px;
